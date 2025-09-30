@@ -53,7 +53,7 @@ export default function App() {
         </aside>
       </main>
 
-      <footer className="footer"></footer>
+      <footer className="footer">https://github.com/fay-ehi/Task-3</footer>
     </>
   );
 }
