@@ -53,7 +53,7 @@ export default function App() {
         </aside>
       </main>
 
-      <footer className="footer"> <a target='blank' href="https://github.com/fay-ehi/Task-3" /> </footer>
+      <footer className="footer"> <a href="https://github.com/fay-ehi/Task-3">Github repo</a> </footer>
     </>
   );
 }
