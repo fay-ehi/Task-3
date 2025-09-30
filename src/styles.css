@@ -1,0 +1,25 @@
+:root{
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --accent:#0b7285;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:var(--bg);color:#0f172a}
+
+.app-header{background:linear-gradient(90deg, #0ea5a4, #06b6d4);color:#fff;padding:20px 24px}
+.app-header h1{margin:0;font-size:20px}
+.subtitle{margin:4px 0 0;font-size:13px;opacity:0.9}
+.container{display:flex;gap:20px;padding:20px}
+.left{flex:1}
+.right{width:320px}
+.add-form{display:flex;gap:8px;margin-bottom:12px}
+.add-form input{flex:1;padding:8px;border:1px solid #e5e7eb;border-radius:6px}
+.add-form button{padding:8px 12px;border:0;background:var(--accent);color:#fff;border-radius:6px}
+.task-list{display:flex;flex-direction:column;gap:8px}
+.task-item{display:flex;align-items:center;justify-content:space-between;padding:10px;background:var(--card);border-radius:8px;border:1px solid #e6eef2}
+.task-item.done .task-text{text-decoration:line-through;color:var(--muted)}
+.task-actions button{border:0;background:#ef4444;color:#fff;padding:6px 8px;border-radius:6px}
+.timer-card{background:var(--card);padding:12px;border-radius:8px;border:1px solid #e6eef2;margin-bottom:12px}
+.notes{background:var(--card);padding:12px;border-radius:8px;border:1px solid #e6eef2}
+.footer{text-align:center;padding:12px;color:var(--muted);font-size:13px}
